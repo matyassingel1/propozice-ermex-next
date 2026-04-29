@@ -1,0 +1,2 @@
+:HL["/propozice-ermex-next/_next/static/chunks/15bn87_8f~ze3.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"OlAAGaMBgsYw0Jwf2kZ3i"}
